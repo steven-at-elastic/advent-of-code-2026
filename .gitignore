@@ -32,3 +32,7 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Advent of Code asks that inputs and puzzle text are not shared
+inputs/*.txt
+puzzle.md
