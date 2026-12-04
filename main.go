@@ -6,6 +6,7 @@ import (
 	"strconv"
 
 	"aoc/day01"
+	"aoc/day02"
 	"aoc/internal/input"
 )
 
@@ -13,6 +14,7 @@ type part func(lines []string) (int, error)
 
 var days = map[int][2]part{
 	1: {day01.Part1, day01.Part2},
+	2: {day02.Part1, day02.Part2},
 }
 
 func main() {
